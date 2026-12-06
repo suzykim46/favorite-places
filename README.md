@@ -28,6 +28,12 @@ GitHub로 만들 홈페이지의 주제를 정하기 위해 팀원들과 이야�
   - **성수동:** 감각적인 딥 그린·차콜 톤
   - **삼성동:** 정돈된 느낌의 네이비·블루그레이 톤
 
+### 홈페이지 화면
+
+| 첫 화면 | 망원동 카드를 펼친 화면 |
+| --- | --- |
+| <img src="https://github.com/user-attachments/assets/e448f864-44fb-4af6-ada1-e2738e627ef3" width="320" alt="망원동, 성수동, 삼성동 카드를 보여주는 홈페이지 첫 화면"> | <img src="https://github.com/user-attachments/assets/7a7c7dc3-f557-4213-aaf7-9bfee36b8d34" width="320" alt="망원동 카드를 펼쳐 카페, 맛집, 포토스팟, 볼거리, 산책로를 보여주는 화면"> |
+
 ---
 
 ## 사용 기술 및 구현 방식
