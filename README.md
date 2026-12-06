@@ -40,17 +40,24 @@ GitHub로 만들 홈페이지의 주제를 정하기 위해 팀원들과 이야�
 
 ## GitHub 활동 요약
 
-[이슈 #1](https://github.com/suzykim46/favorite-places/issues/1)에 홈페이지 기본 구조 만들기 작업을 등록했습니다. 기본 화면은 `feature/home-layout` 브랜치에서 작업하고 [Pull Request #2](https://github.com/suzykim46/favorite-places/pull/2)를 통해 `main`에 병합했습니다. 이후 지역별 소개와 사진을 추가하고, 카드의 접기·펼치기 동작, 지도 링크, 사진 출처와 이미지 표시를 수정했습니다. 최종 웹페이지는 GitHub Pages로 배포했습니다.
+### 1. 홈페이지 기본 구조 제작
+
+[이슈 #1](https://github.com/suzykim46/favorite-places/issues/1)에 홈페이지 기본 구조를 만드는 작업을 등록했습니다. `feature/home-layout` 브랜치에서 지역 메뉴와 카드가 들어간 첫 화면을 만들고, `index.html`에 `style.css`를 연결해 디자인을 적용했습니다. 완성한 기본 화면은 [Pull Request #2](https://github.com/suzykim46/favorite-places/pull/2)를 통해 `main` 브랜치에 병합했습니다.
+
+### 2. 지역별 장소 소개와 사진 추가
+
+- **망원동:** 카페 호버, 오시 망원본점, 더트 프로젝트, 한강공원 등 장소별 소개를 작성하고 사진을 연결했습니다. 장소에 따라 지도 링크도 추가해 소개를 읽은 뒤 위치를 확인할 수 있게 했습니다.
+- **성수동:** `index.html`에 성수동 상세 영역을 추가하고, 장소 소개와 사진을 넣었습니다. 사진이 화면에서 깨져 보이는 부분은 이미지 파일을 추가로 업로드하고 연결 상태를 수정했습니다.
+- **삼성동:** 앤써 서울, 길목 등 카페와 맛집을 소개하고, 장소별 카드를 따로 펼쳐 볼 수 있게 했습니다. 별마당 도서관, 봉은사, 삼성해맞이공원 등 볼거리와 산책 장소의 소개 및 사진도 추가했습니다. [Pull Request #9](https://github.com/suzykim46/favorite-places/pull/9) · [Pull Request #10](https://github.com/suzykim46/favorite-places/pull/10)
+
+### 3. 세 지역의 화면 구성 점검 및 배포
+
+- **카드 접기·펼치기** — `<summary>`에는 동네 이름이나 장소 이름을 넣고, `<details>` 안에는 펼쳤을 때 보이는 내용을 넣었습니다. 동네 카드 안에 장소 카드가 들어가는 구조에 맞춰 태그를 닫는 위치를 점검했습니다.
+- **사진 연결과 배치** — 화면에 보이지 않는 사진은 `<img>`의 `src`에 적힌 경로와 실제 파일 이름을 비교했습니다. `style.css`에서 사진의 너비와 간격을 조정하고, `.photo-caption`으로 사진 출처를 본문과 구분했습니다.
+- **지도 링크 수정** — `<a>` 태그의 `href`에 입력한 지도 주소와 따옴표를 확인하고, 지도 링크가 새 탭에서 열리도록 설정했습니다.
+- **변경 사항 기록 및 배포** — 지역별 콘텐츠 추가와 화면 수정 내용을 커밋으로 기록했습니다. 변경 사항을 합친 뒤 GitHub Pages로 홈페이지를 배포해 웹주소로 접속할 수 있게 했습니다.
 
 [커밋 기록](https://github.com/suzykim46/favorite-places/commits/main/) · [Pull Request 목록](https://github.com/suzykim46/favorite-places/pulls)
-
-### 제작 및 협업 과정에서 다듬은 점
-
-- `<details>`와 `</details>` 태그 중첩·닫힘 위치를 정비해 동네 및 장소별 접기/펼치기 동작이 서로 꼬이지 않도록 맞췄습니다.
-- 외부 링크의 `href` 따옴표 누락을 점검하고, 새 탭 열기(`target="_blank" rel="noopener noreferrer"`) 속성을 적용했습니다.
-- 사진 크기를 2장 배치에 맞게 조정하고, 지도 이미지를 덜어내는 대신 사진 출처 표기를 더해 가독성과 정보 전달력을 높였습니다.
-
----
 
 ### 팀원 역할 분담
 
